@@ -32,6 +32,7 @@ The laboratory materials are organized into sequential units.
 
 - [Unidad 0 — Introducción a GNU Octave](common/unidad-0-intro-octave/README.md)
 - [Unidad 1 — Primer experimento económico en Octave](common/unidad-1-primer-experimento/README.md)
+- [Unidad 2 - Modelos lineales e IS-LM](common/unidad-2-modelos-lineales/README.md)
 
 Teaching materials and instructions are provided in Spanish.
 Students should begin with Unidad 0 before proceeding to Unidad 1.
